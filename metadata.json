@@ -1,0 +1,6 @@
+{
+  "name": "FinSight Contábil AI",
+  "description": "Plataforma analítica executiva para diagnóstico fundamentalista de Balanço Patrimonial, DRE e Balancetes com simulador de sensibilidade e fallback configurável via OpenRouter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
